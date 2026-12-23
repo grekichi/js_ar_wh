@@ -24,7 +24,7 @@
                 <a-asset-item id="model" src="../../../src/model/unicorn/unicorn_final.glb"></a-asset-item>
 
                 <!-- 文字画像 -->
-                <img id="ny_string" src="../../../src/picture/ny_string.png">
+                <img id="27string" src="../../../src/picture/27greet_str.png">
             </a-assets>
             <!-- a-markerのtypeにpatternを設定し、作ったpattファイルをurlに指定 -->
             <a-marker preset="hiro">
@@ -35,9 +35,9 @@
                 <!-- ユニコーンモデル -->
                 <a-entity gltf-model="#model" scale="1 1 1" position="0 0.2 0" rotation="0 -60 0" animation-mixer></a-entity>
 
-                <!-- 文字回転のアニメーション -->
-                <a-entity rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear; dir: reverse">
-                    <a-image src="#ny_string" width="3" height="3" rotation="-90 0 0"></a-image>
+                <!-- 文字のアニメーション -->
+                <a-entity>
+                    <a-image src="#27string" width="2" height="2" position="20 0 0" rotation="-90 0 0"></a-image>
                 </a-entity>
 
                 <!-- FBXモデル -->
