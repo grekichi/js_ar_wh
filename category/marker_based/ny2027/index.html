@@ -21,7 +21,7 @@
                 <!-- <a-asset-item id="mtl" src="../../../src/model/gltf/unicorn.mtl"></a-asset-item> -->
                 
                 <!-- targetアニメーションモデル -->
-                <a-asset-item id="model" src="../../../src/model/unicorn/unicorn_7comp.glb"></a-asset-item>
+                <a-asset-item id="model" src="../../../src/model/unicorn/unicorn_final.glb"></a-asset-item>
 
                 <!-- 文字画像 -->
                 <img id="27string" src="../../../src/picture/27greet_str.png">
@@ -33,11 +33,11 @@
                 <!-- <a-box position="0 1 0" width="3" height="3" depth="3" color="blue"></a-box> -->
                 
                 <!-- ユニコーンモデル -->
-                <a-entity gltf-model="#model" scale="1 1 1" position="0 0.2 0" rotation="0 -60 0" animation-mixer></a-entity>
+                <a-entity gltf-model="#model" scale="1 1 1" position="0 0.2 0" rotation="-90 -60 0" animation-mixer></a-entity>
 
                 <!-- 文字のアニメーション -->
                 <a-entity>
-                    <a-image src="#27string" width="2" height="2" position="20 0 0" rotation="-90 0 0"></a-image>
+                    <a-image src="#27string" width="2" height="2" position="0.3 0.2 0" rotation="-90 0 0"></a-image>
                 </a-entity>
 
                 <!-- FBXモデル -->
